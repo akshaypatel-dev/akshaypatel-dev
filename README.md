@@ -1,11 +1,3 @@
-[github_profile_readme.md](https://github.com/user-attachments/files/36973792/github_profile_readme.md)
-Hi there 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.svg" />
-  <img src="./assets/profile-dark.svg" width="100%" alt="Akshay Kumar Patel — Engineering Summary" />
-</picture>
-
 ### Hi, I'm Akshay
 
 I'm a Senior Software Engineer based in Bournemouth, UK, working across Agentic AI orchestration, distributed systems, and high-performance product UIs. At **J.P. Morgan Chase & Co.**, I spend most of my time on applied orchestration—wiring Moveworks connectors, scoped tools, evaluation signals, and policy gates so internal assistants can take real action across **250,000+** users without turning into black-box liability.
